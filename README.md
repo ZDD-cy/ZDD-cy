@@ -53,8 +53,8 @@
 ## 👀 访客计数
 
 <p align="center">
-  <!-- TODO: 替换为哀鸿主题（需自建 Moe-Counter 并放入哀鸿 0-9 素材） -->
-  <img src="https://count.getloli.com/get/@ZDD-cy?theme=konayan" alt="访客计数器" />
+  <!-- 哀鸿主题访客计数器：由 Actions 每 2 小时生成 -->
+  <img width="560" src="https://raw.githubusercontent.com/ZDD-cy/ZDD-cy/output/aihong-counter.svg" alt="访客计数器" />
 </p>
 
 <!-- ============ 底部波浪 ============ -->
