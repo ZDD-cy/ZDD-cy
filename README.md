@@ -23,21 +23,20 @@
 ## 📊 GitHub 活动图
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZDD-cy&bg_color=0d1117&color=9aa7b8&line=58a6ff&point=e6edf3&area=true&area_color=58a6ff&hide_border=true&radius=8&custom_title=%E9%9D%92%E7%81%AF%E7%9A%84%E8%B4%A1%E7%8C%AE%E6%9B%B2%E7%BA%BF" />
+  <img width="100%" src="https://raw.githubusercontent.com/ZDD-cy/ZDD-cy/output/activity-graph.svg" />
 </p>
 
 ## 📈 数据统计
 
 <p align="center">
-  <img height="170" src="https://github-stats.ubrong.com/api?username=ZDD-cy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=9aa7b8&text_color=c9d1d9&include_all_commits=true&count_private=true&locale=cn" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ZDD-cy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=9aa7b8&text_color=c9d1d9&locale=cn" />
   <img height="170" src="https://github-stats.ubrong.com/api/top-langs/?username=ZDD-cy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=cn" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ZDD-cy&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=FB7299&currStreakLabel=58a6ff&locale=zh_Hans" />
 </p>
 <p align="center">
-  <img src="https://stats.justsong.cn/api/github?username=ZDD-cy&lang=zh-CN&theme=dark" />
-  <img src="https://stats.justsong.cn/api/bilibili/?id=660716498&lang=zh-CN&theme=dark" />
+  <a href="https://space.bilibili.com/660716498"><img height="170" src="https://raw.githubusercontent.com/ZDD-cy/ZDD-cy/output/bilibili-card.svg" /></a>
 </p>
 
 ## 🐍 贡献贪吃蛇
