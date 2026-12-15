@@ -38,7 +38,18 @@ out = (
     f'width="{total}" height="{H}" viewBox="0 0 {total} {H}">'
     f'<title>visitors: {count}</title><defs>{"".join(defs)}</defs>{"".join(uses)}</svg>'
 )
-os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
-with open(OUT, "w", encoding="utf-8") as f:
-    f.write(out)
+try:
+    os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as f:
+        f.write(out)
+except PermissionError:
+    # dist/ is created by the snk docker action as root on CI runners
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", encoding="utf-8", suffix=".svg", delete=False) as f:
+        f.write(out)
+        tmp = f.name
+    subprocess.run(["sudo", "mkdir", "-p", os.path.dirname(OUT) or "."], check=True)
+    subprocess.run(["sudo", "cp", tmp, OUT], check=True)
+    subprocess.run(["sudo", "chmod", "644", OUT], check=True)
 print("wrote", OUT)
