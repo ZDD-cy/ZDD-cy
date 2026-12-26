@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170">
+<style>
+.t{fill:#FB7299;font:700 20px 'Segoe UI','Microsoft YaHei',sans-serif}
+.v{fill:#e6edf3;font:700 30px 'Segoe UI',Ubuntu,sans-serif;animation:f 1s ease}
+.k{fill:#8b949e;font:14px 'Segoe UI','Microsoft YaHei',sans-serif}
+.u{fill:#8b949e;font:12px 'Segoe UI',Ubuntu,sans-serif}
+@keyframes f{from{opacity:0}}
+</style>
+<rect width="420" height="170" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="6" height="170" rx="3" fill="#FB7299"/>
+<text x="40" y="48" class="t">一只乃灯 的 B 站数据</text>
+<text x="396" y="48" class="u" text-anchor="end">UID 660716498</text>
+<line x1="40" y1="64" x2="396" y2="64" stroke="#21262d"/>
+<text x="40" y="112" class="v">1,807</text><text x="40" y="138" class="k">粉丝</text><text x="220" y="112" class="v">1,772</text><text x="220" y="138" class="k">关注</text>
+</svg>
